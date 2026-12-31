@@ -1,0 +1,13 @@
+POST {{baseUrl}}/usuario/criar
+content-type: application/json
+
+{
+    "nome":"Teste",
+    "email":"teste4@teste.com",
+    "cpf_cnpj":"l9dse51e000114",
+    "data_nascimento":"2026-12-31",
+    "senha":"123456789012Aa!",
+    "senha_confirmacao":"123456789012Aa!"
+}
+
+
